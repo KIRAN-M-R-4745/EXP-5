@@ -10,7 +10,7 @@
 
 To study the Zener diode as a voltage regulator and to obtain its line regulation and load regulation characteristics.
 
-## APPARATUS REQUIRED
+## APPARATUS REQUIRED 
 
 | S. No. | Name of the apparatus | Range | Quantity |
 |:---:|:---:|:---:|:---:|
