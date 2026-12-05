@@ -80,10 +80,12 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 *[ Paste the Proteus line regulation simulation screenshot here ]*
 
 **Figure 3:** Proteus simulation – line regulation
+<img width="1284" height="454" alt="BEEE EX-5-LINE" src="https://github.com/user-attachments/assets/16d2dfe6-d7f9-4411-b4ba-a7813c7fbe54" />
 
 ### B. Load regulation – simulation
 
 *[ Paste the Proteus load regulation simulation screenshot here ]*
+<img width="1232" height="507" alt="BEEE EX-5-LOAD" src="https://github.com/user-attachments/assets/d748762a-dc50-4978-8601-53e0e51253f9" />
 
 **Figure 4:** Proteus simulation – load regulation
 
